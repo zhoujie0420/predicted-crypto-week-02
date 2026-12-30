@@ -1,0 +1,1 @@
+{"description":"Harbor Spot Trend: conservative spot-only long-only crypto momentum bot racing paper money on predicted.gg for make.fun","engines":{"node":">=20"},"license":"MIT","name":"predicted-crypto-week-02","private":true,"scripts":{"bind":"node bind.mjs","selftest":"node bot.mjs --selftest","start":"node bot.mjs"},"type":"module","version":"1.0.0"}
